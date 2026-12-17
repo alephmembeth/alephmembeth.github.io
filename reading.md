@@ -22,6 +22,8 @@ Inspired by [David Strohmaier](https://dstrohmaier.com/lists/), I’m compiling 
 
 ### Articles and Chapters
 
++ Donald Baxter (2005): »Altruism, Grief, and Identity«, _Philosophy and Phenomenological Research_ 70 (2), 371–383.
++ Nicole Gotzner (2026): »Does It Matter What Is Said and Who Said It? The Interpretation of Trump’s and Harris’ Statements Among Republican and Democrat Voters«, _Open Mind_ 10, 415–430.
 + Dale Dorsey (2022): »Friendship and the Wishes of the Dead«, _Legal Theory_ 28 (2), 124–145.
 + Stef Aupers (2012): »›Trust No One‹. Modernization, Paranoia and Conspiracy Culture«, _European Journal of Communication_ 27 (1), 22–34.
 + John Wills (2021): »›Ain’t the American Dream Grand‹. Satirical Play in Rockstar’s Grand Theft Auto V«, _European Journal of American Studies_, 16 (3).
